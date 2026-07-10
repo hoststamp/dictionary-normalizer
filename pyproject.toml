@@ -14,10 +14,10 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = [
-  "coverage==7.14.1",
-  "pytest==9.0.3",
-  "ruff==0.15.15",
-  "mypy==2.1.0",
+  "coverage==7.15.0",
+  "pytest==9.1.1",
+  "ruff==0.15.21",
+  "mypy==2.2.0",
 ]
 
 [project.scripts]
